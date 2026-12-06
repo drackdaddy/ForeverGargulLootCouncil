@@ -1,0 +1,20 @@
+## Interface: 16001
+## Title: Gargul |cff8aecffLoot Council|r
+## Notes: Lightweight loot council voting on top of Gargul roll-offs.|nOnly the master looter and council members need this - raiders keep stock Gargul.
+## Author: Feraline
+## Version: 2.0.0
+## Dependencies: Gargul
+## OptionalDeps: AtlasLootClassic
+## SavedVariables: ForeverGargulLootCouncilDB
+
+Core\Init.lua
+Core\Changelog.lua
+Core\Comms.lua
+Core\Rolls.lua
+Core\Awards.lua
+Core\Gear.lua
+Core\SetBonus.lua
+Core\Session.lua
+Core\Notes.lua
+UI\Panel.lua
+UI\Settings.lua
